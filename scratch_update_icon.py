@@ -2,6 +2,8 @@ import base64
 import io
 from PIL import Image
 
+import utils.transport
+import utils.session
 img = Image.open('c:/Users/azaan/e_commerce_web/public/images/avatar.png').resize((128, 128), Image.Resampling.LANCZOS)
 buf = io.BytesIO()
 img.save(buf, format='PNG')
